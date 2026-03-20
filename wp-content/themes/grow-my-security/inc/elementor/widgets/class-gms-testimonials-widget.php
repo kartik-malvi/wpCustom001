@@ -74,6 +74,7 @@ class Testimonials_Widget extends GMS_Widget_Base {
 		);
 		$this->end_controls_section();
 
+		$this->add_widget_style_controls( 'testimonials_section_style', '{{WRAPPER}} .gms-widget' );
 		$this->add_box_style_controls( 'testimonials_box', '{{WRAPPER}} .gms-testimonial-card' );
 	}
 

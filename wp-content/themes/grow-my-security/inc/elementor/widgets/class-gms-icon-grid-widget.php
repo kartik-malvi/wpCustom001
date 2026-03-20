@@ -94,6 +94,8 @@ class Icon_Grid_Widget extends GMS_Widget_Base {
 		$this->add_control( 'footer_text', [ 'label' => __( 'Footer Text', 'grow-my-security' ), 'type' => Controls_Manager::TEXTAREA, 'default' => 'Don’t see your industry? Contact us to see if we can help you.' ] );
 
 		$this->end_controls_section();
+
+		$this->add_widget_style_controls( 'icon_grid_section_style', '{{WRAPPER}} .gms-widget' );
 	}
 
 	private function render_icon( string $icon ): string {

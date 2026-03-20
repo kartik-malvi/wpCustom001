@@ -97,6 +97,8 @@ class Service_Grid_Widget extends GMS_Widget_Base {
 		);
 
 		$this->end_controls_section();
+
+		$this->add_widget_style_controls( 'service_grid_section_style', '{{WRAPPER}} .gms-widget' );
 	}
 
 	protected function render() {

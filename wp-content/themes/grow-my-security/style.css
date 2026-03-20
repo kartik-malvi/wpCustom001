@@ -30,6 +30,11 @@ Text Domain: grow-my-security
   --gms-content-width: 1288px;
   --gms-content-gutter: 32px;
   --gms-section-gap: 104px;
+  --gms-button-radius: 8px;
+  --gms-base-font-size: 15.5px;
+  --gms-header-bg: rgba(26, 11, 10, 0.94);
+  --gms-footer-bg: #090505;
+  --gms-site-bg-image: none;
   --gms-font-heading: "Manrope", sans-serif;
   --gms-font-body: "Inter", sans-serif;
 }
@@ -49,10 +54,14 @@ body {
   background:
     radial-gradient(circle at top right, rgba(239, 32, 20, 0.18), transparent 26%),
     radial-gradient(circle at 20% 14%, rgba(170, 61, 58, 0.18), transparent 22%),
+    var(--gms-site-bg-image),
     linear-gradient(180deg, #1b0f0d 0%, var(--gms-bg) 16%, #100807 100%);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat;
+  background-position: top right, 20% 14%, center top, center top;
+  background-size: auto, auto, cover, auto;
   color: var(--gms-text);
   font-family: var(--gms-font-body);
-  font-size: 15.5px;
+  font-size: var(--gms-base-font-size);
   line-height: 1.65;
 }
 
@@ -127,7 +136,7 @@ textarea {
   z-index: 1000;
   border-bottom: 1px solid rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(14px);
-  background: rgba(26, 11, 10, 0.94);
+  background: var(--gms-header-bg);
 }
 
 .gms-header-inner {
@@ -182,7 +191,7 @@ button[type="submit"] {
   gap: 10px;
   min-height: 42px;
   padding: 0 18px;
-  border-radius: 8px;
+  border-radius: var(--gms-button-radius);
   border: 1px solid transparent;
   font-weight: 700;
   font-size: 0.8rem;
@@ -351,7 +360,7 @@ button[type="submit"]:hover {
 .gms-site-footer {
   margin-top: var(--gms-section-gap);
   border-top: 1px solid rgba(255, 255, 255, 0.06);
-  background: #090505;
+  background: var(--gms-footer-bg);
 }
 
 .gms-footer-grid {

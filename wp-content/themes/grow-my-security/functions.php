@@ -10,6 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 require_once get_template_directory() . '/inc/demo-data.php';
+require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/elementor.php';
 
 function gms_theme_version() {
@@ -84,18 +85,62 @@ function gms_enqueue_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'gms_enqueue_assets' );
 
+function gms_hex_to_rgba( $color, float $alpha ): string {
+	$color = sanitize_hex_color( $color );
+
+	if ( ! $color ) {
+		return 'rgba(239, 32, 20, ' . $alpha . ')';
+	}
+
+	$red   = hexdec( substr( $color, 1, 2 ) );
+	$green = hexdec( substr( $color, 3, 2 ) );
+	$blue  = hexdec( substr( $color, 5, 2 ) );
+
+	return sprintf( 'rgba(%d, %d, %d, %.2f)', $red, $green, $blue, $alpha );
+}
+
 function gms_get_dynamic_theme_css() {
-	$accent     = get_theme_mod( 'gms_accent_color', '#ef2014' );
-	$background = get_theme_mod( 'gms_background_color', '#130b0a' );
-	$heading    = get_theme_mod( 'gms_heading_font', 'Manrope' );
-	$body       = get_theme_mod( 'gms_body_font', 'Inter' );
+	$defaults               = gms_get_theme_style_defaults();
+	$accent                 = sanitize_hex_color( get_theme_mod( 'gms_accent_color', $defaults['gms_accent_color'] ) ) ?: $defaults['gms_accent_color'];
+	$background             = sanitize_hex_color( get_theme_mod( 'gms_background_color', $defaults['gms_background_color'] ) ) ?: $defaults['gms_background_color'];
+	$background_alt         = sanitize_hex_color( get_theme_mod( 'gms_background_alt_color', $defaults['gms_background_alt_color'] ) ) ?: $defaults['gms_background_alt_color'];
+	$surface                = sanitize_hex_color( get_theme_mod( 'gms_surface_color', $defaults['gms_surface_color'] ) ) ?: $defaults['gms_surface_color'];
+	$surface_alt            = sanitize_hex_color( get_theme_mod( 'gms_surface_alt_color', $defaults['gms_surface_alt_color'] ) ) ?: $defaults['gms_surface_alt_color'];
+	$text                   = sanitize_hex_color( get_theme_mod( 'gms_text_color', $defaults['gms_text_color'] ) ) ?: $defaults['gms_text_color'];
+	$text_muted             = sanitize_hex_color( get_theme_mod( 'gms_text_muted_color', $defaults['gms_text_muted_color'] ) ) ?: $defaults['gms_text_muted_color'];
+	$heading                = gms_get_font_stack( (string) get_theme_mod( 'gms_heading_font', $defaults['gms_heading_font'] ), $defaults['gms_heading_font'] );
+	$body                   = gms_get_font_stack( (string) get_theme_mod( 'gms_body_font', $defaults['gms_body_font'] ), $defaults['gms_body_font'] );
+	$base_font_size         = gms_sanitize_positive_float( get_theme_mod( 'gms_base_font_size', $defaults['gms_base_font_size'] ) );
+	$content_width          = gms_sanitize_positive_int( get_theme_mod( 'gms_content_width', $defaults['gms_content_width'] ) );
+	$content_gutter         = gms_sanitize_positive_int( get_theme_mod( 'gms_content_gutter', $defaults['gms_content_gutter'] ) );
+	$section_gap            = gms_sanitize_positive_int( get_theme_mod( 'gms_section_gap', $defaults['gms_section_gap'] ) );
+	$button_radius          = gms_sanitize_positive_int( get_theme_mod( 'gms_button_radius', $defaults['gms_button_radius'] ) );
+	$header_background      = sanitize_hex_color( get_theme_mod( 'gms_header_background_color', $defaults['gms_header_background_color'] ) ) ?: $defaults['gms_header_background_color'];
+	$footer_background      = sanitize_hex_color( get_theme_mod( 'gms_footer_background_color', $defaults['gms_footer_background_color'] ) ) ?: $defaults['gms_footer_background_color'];
+	$site_background_image  = esc_url_raw( (string) get_theme_mod( 'gms_site_background_image', $defaults['gms_site_background_image'] ) );
+	$site_background_css    = $site_background_image ? 'url("' . $site_background_image . '")' : 'none';
+	$accent_glow            = gms_hex_to_rgba( $accent, 0.38 );
 
 	return sprintf(
-		':root{--gms-accent:%1$s;--gms-bg:%2$s;--gms-font-heading:"%3$s",sans-serif;--gms-font-body:"%4$s",sans-serif;}',
-		sanitize_hex_color( $accent ) ?: '#ef2014',
-		sanitize_hex_color( $background ) ?: '#130b0a',
-		esc_html( $heading ),
-		esc_html( $body )
+		':root{--gms-accent:%1$s;--gms-accent-soft:%1$s;--gms-accent-glow:%2$s;--gms-bg:%3$s;--gms-bg-2:%4$s;--gms-surface:%5$s;--gms-surface-2:%6$s;--gms-text:%7$s;--gms-text-muted:%8$s;--gms-text-subtle:%8$s;--gms-font-heading:%9$s;--gms-font-body:%10$s;--gms-base-font-size:%11$spx;--gms-content-width:%12$spx;--gms-content-gutter:%13$spx;--gms-section-gap:%14$spx;--gms-button-radius:%15$spx;--gms-header-bg:%16$s;--gms-footer-bg:%17$s;--gms-site-bg-image:%18$s;}',
+		$accent,
+		$accent_glow,
+		$background,
+		$background_alt,
+		$surface,
+		$surface_alt,
+		$text,
+		$text_muted,
+		$heading,
+		$body,
+		$base_font_size,
+		$content_width,
+		$content_gutter,
+		$section_gap,
+		$button_radius,
+		$header_background,
+		$footer_background,
+		$site_background_css
 	);
 }
 

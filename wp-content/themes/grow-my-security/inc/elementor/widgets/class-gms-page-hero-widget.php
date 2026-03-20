@@ -106,6 +106,8 @@ class Page_Hero_Widget extends GMS_Widget_Base {
 		);
 
 		$this->end_controls_section();
+
+		$this->add_widget_style_controls( 'page_hero_section_style', '{{WRAPPER}} .gms-page-hero' );
 	}
 
 	protected function render() {

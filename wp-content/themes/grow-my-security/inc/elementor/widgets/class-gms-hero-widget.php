@@ -92,6 +92,7 @@ class Hero_Widget extends GMS_Widget_Base {
 
 		$this->end_controls_section();
 
+		$this->add_widget_style_controls( 'hero_section_style', '{{WRAPPER}} .gms-hero' );
 		$this->add_box_style_controls( 'hero_box', '{{WRAPPER}} .gms-hero' );
 	}
 

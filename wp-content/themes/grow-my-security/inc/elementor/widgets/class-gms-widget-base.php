@@ -8,6 +8,7 @@
 namespace GMS\Elementor\Widgets;
 
 use Elementor\Controls_Manager;
+use Elementor\Group_Control_Background;
 use Elementor\Group_Control_Typography;
 use Elementor\Widget_Base;
 
@@ -101,6 +102,62 @@ abstract class GMS_Widget_Base extends Widget_Base {
 				'name'     => $section_id . '_heading_typography',
 				'label'    => __( 'Heading Typography', 'grow-my-security' ),
 				'selector' => $selector . ' h1, ' . $selector . ' h2, ' . $selector . ' h3, ' . $selector . ' h4',
+			]
+		);
+
+		$this->end_controls_section();
+	}
+
+	protected function add_widget_style_controls( $section_id, $selector ) {
+		$this->start_controls_section(
+			$section_id,
+			[
+				'label' => __( 'Section Style', 'grow-my-security' ),
+				'tab'   => Controls_Manager::TAB_STYLE,
+			]
+		);
+
+		$this->add_group_control(
+			Group_Control_Background::get_type(),
+			[
+				'name'     => $section_id . '_background',
+				'types'    => [ 'classic', 'gradient' ],
+				'selector' => $selector,
+			]
+		);
+
+		$this->add_control(
+			$section_id . '_text_color',
+			[
+				'label'     => __( 'Text Color', 'grow-my-security' ),
+				'type'      => Controls_Manager::COLOR,
+				'selectors' => [
+					$selector . ', ' . $selector . ' h1, ' . $selector . ' h2, ' . $selector . ' h3, ' . $selector . ' h4, ' . $selector . ' h5, ' . $selector . ' h6, ' . $selector . ' p, ' . $selector . ' li, ' . $selector . ' a, ' . $selector . ' span' => 'color: {{VALUE}};',
+				],
+			]
+		);
+
+		$this->add_responsive_control(
+			$section_id . '_padding',
+			[
+				'label'      => __( 'Padding', 'grow-my-security' ),
+				'type'       => Controls_Manager::DIMENSIONS,
+				'size_units' => [ 'px', '%' ],
+				'selectors'  => [
+					$selector => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+				],
+			]
+		);
+
+		$this->add_responsive_control(
+			$section_id . '_border_radius',
+			[
+				'label'      => __( 'Border Radius', 'grow-my-security' ),
+				'type'       => Controls_Manager::DIMENSIONS,
+				'size_units' => [ 'px', '%' ],
+				'selectors'  => [
+					$selector => 'border-radius: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+				],
 			]
 		);
 

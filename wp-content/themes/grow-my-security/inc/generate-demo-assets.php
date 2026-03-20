@@ -539,10 +539,23 @@ foreach ( $pages as $slug => $data ) {
 
 $customizer = [
 	'theme_mods' => [
-		'gms_accent_color'     => $config['tokens']['accent'],
-		'gms_background_color' => $config['tokens']['background'],
-		'gms_heading_font'     => $config['tokens']['heading_font'],
-		'gms_body_font'        => $config['tokens']['body_font'],
+		'gms_accent_color'            => $config['tokens']['accent'],
+		'gms_background_color'        => $config['tokens']['background'],
+		'gms_background_alt_color'    => $config['tokens']['background_2'],
+		'gms_surface_color'           => $config['tokens']['surface'],
+		'gms_surface_alt_color'       => $config['tokens']['surface_soft'],
+		'gms_text_color'              => $config['tokens']['text'],
+		'gms_text_muted_color'        => $config['tokens']['text_muted'],
+		'gms_heading_font'            => $config['tokens']['heading_font'],
+		'gms_body_font'               => $config['tokens']['body_font'],
+		'gms_base_font_size'          => 15.5,
+		'gms_content_width'           => 1288,
+		'gms_content_gutter'          => 32,
+		'gms_section_gap'             => 104,
+		'gms_button_radius'           => 8,
+		'gms_header_background_color' => '#1a0b0a',
+		'gms_footer_background_color' => '#090505',
+		'gms_site_background_image'   => '',
 	],
 ];
 

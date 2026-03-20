@@ -48,6 +48,8 @@ class Contact_Form_Widget extends GMS_Widget_Base {
 		$this->add_control( 'services_list', [ 'label' => __( 'Services List', 'grow-my-security' ), 'type' => Controls_Manager::TEXTAREA, 'description' => __( 'One per line.', 'grow-my-security' ) ] );
 		$this->add_control( 'footer_chips', [ 'label' => __( 'Footer Chips', 'grow-my-security' ), 'type' => Controls_Manager::TEXTAREA, 'description' => __( 'One per line.', 'grow-my-security' ), 'default' => "24-48 hour response\nNo spam, ever\nLocal experts" ] );
 		$this->end_controls_section();
+
+		$this->add_widget_style_controls( 'contact_form_section_style', '{{WRAPPER}} .gms-widget' );
 	}
 
 	private function render_lines( string $text, string $tag = 'li' ): void {

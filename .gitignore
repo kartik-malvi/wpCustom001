@@ -1,5 +1,6 @@
 .DS_Store
 Thumbs.db
+*.dmg
 
 # Generated local WordPress data
 /available-site-translations.json

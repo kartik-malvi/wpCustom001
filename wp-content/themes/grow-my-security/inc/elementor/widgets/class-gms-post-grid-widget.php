@@ -77,6 +77,7 @@ class Post_Grid_Widget extends GMS_Widget_Base {
 		);
 		$this->end_controls_section();
 
+		$this->add_widget_style_controls( 'post_grid_section_style', '{{WRAPPER}} .gms-widget' );
 		$this->add_box_style_controls( 'post_box', '{{WRAPPER}} .gms-post-card' );
 	}
 

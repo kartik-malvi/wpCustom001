@@ -179,6 +179,8 @@ class Service_Detail_Widget extends GMS_Widget_Base {
 			]
 		);
 		$this->end_controls_section();
+
+		$this->add_widget_style_controls( 'service_detail_section_style', '{{WRAPPER}} .gms-widget' );
 	}
 
 	private function render_paragraphs( string $text ): void {

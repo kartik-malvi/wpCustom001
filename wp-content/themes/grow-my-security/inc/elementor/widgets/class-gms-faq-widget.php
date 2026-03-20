@@ -77,6 +77,7 @@ class Faq_Widget extends GMS_Widget_Base {
 		);
 		$this->end_controls_section();
 
+		$this->add_widget_style_controls( 'faq_section_style', '{{WRAPPER}} .gms-widget' );
 		$this->add_box_style_controls( 'faq_box', '{{WRAPPER}} .gms-faq-item' );
 	}
 
