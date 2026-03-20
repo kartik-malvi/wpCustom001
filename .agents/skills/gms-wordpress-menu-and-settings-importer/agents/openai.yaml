@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Menu & Settings Importer"
+  short_description: "Import menus and core site settings safely."
+  default_prompt: "Use $gms-wordpress-menu-and-settings-importer to automate menu and site-setting imports for this project."

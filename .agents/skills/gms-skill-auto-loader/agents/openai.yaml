@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Auto Loader"
+  short_description: "Route requests to the right local skills."
+  default_prompt: "Use $gms-skill-auto-loader to choose the right local skills for this project task."

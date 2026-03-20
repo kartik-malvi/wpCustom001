@@ -1,0 +1,4 @@
+interface:
+  display_name: "Custom Elementor Widget Creator"
+  short_description: "Create reusable Elementor widgets for the site."
+  default_prompt: "Use $gms-custom-elementor-widget-creator to build a custom Elementor widget for this project."

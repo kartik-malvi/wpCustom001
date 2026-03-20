@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Improver"
+  short_description: "Tighten WordPress and Elementor task prompts."
+  default_prompt: "Use $gms-prompt-improver to tighten a vague request for this WordPress and Elementor project."

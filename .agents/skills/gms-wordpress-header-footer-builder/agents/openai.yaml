@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Header & Footer Builder"
+  short_description: "Build theme headers and footers cleanly."
+  default_prompt: "Use $gms-wordpress-header-footer-builder to build the header and footer for this WordPress project."

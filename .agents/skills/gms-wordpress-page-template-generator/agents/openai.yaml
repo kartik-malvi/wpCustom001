@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Page Template Generator"
+  short_description: "Generate WordPress page templates cleanly."
+  default_prompt: "Use $gms-wordpress-page-template-generator to create a page template for this WordPress project."

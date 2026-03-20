@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress functions.php Configurator"
+  short_description: "Keep functions.php clean and well-scoped."
+  default_prompt: "Use $gms-wordpress-functions-php-configurator to add or refactor theme setup logic in this project."

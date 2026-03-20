@@ -1,0 +1,4 @@
+interface:
+  display_name: "One-Click Demo Importer Plugin Builder"
+  short_description: "Build repeatable WordPress demo importers."
+  default_prompt: "Use $gms-one-click-demo-importer-plugin-builder to create a one-click demo importer for this project."

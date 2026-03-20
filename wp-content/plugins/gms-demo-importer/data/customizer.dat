@@ -1,0 +1,8 @@
+{
+    "theme_mods": {
+        "gms_accent_color": "#ef2014",
+        "gms_background_color": "#130b0a",
+        "gms_heading_font": "Manrope",
+        "gms_body_font": "Inter"
+    }
+}

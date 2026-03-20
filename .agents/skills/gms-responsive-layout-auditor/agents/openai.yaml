@@ -1,0 +1,4 @@
+interface:
+  display_name: "Responsive Layout Auditor"
+  short_description: "Tighten layout behavior across desktop, tablet, and mobile."
+  default_prompt: "Use $gms-responsive-layout-auditor to match this project's layout across breakpoints."

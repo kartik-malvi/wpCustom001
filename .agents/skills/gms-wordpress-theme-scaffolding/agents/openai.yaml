@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Theme Scaffolding"
+  short_description: "Scaffold clean custom themes for this repo."
+  default_prompt: "Use $gms-wordpress-theme-scaffolding to create a new custom WordPress theme for this project."

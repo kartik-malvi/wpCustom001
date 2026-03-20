@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Design Token Extractor"
+  short_description: "Turn Figma styles into reusable project tokens."
+  default_prompt: "Use $gms-figma-design-token-extractor to map a Figma design into reusable tokens for this WordPress project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Responsive Type Mapper"
+  short_description: "Match responsive typography to the design."
+  default_prompt: "Use $gms-figma-responsive-type-mapper to align typography with the Figma breakpoints."

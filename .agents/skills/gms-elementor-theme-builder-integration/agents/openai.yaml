@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elementor Theme Builder Integration"
+  short_description: "Connect themes cleanly to Elementor Builder."
+  default_prompt: "Use $gms-elementor-theme-builder-integration to add Elementor Theme Builder support to a custom theme in this project."

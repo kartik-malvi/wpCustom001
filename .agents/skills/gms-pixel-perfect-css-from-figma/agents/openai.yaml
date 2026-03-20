@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel-Perfect CSS from Figma"
+  short_description: "Translate Figma layouts into exact CSS."
+  default_prompt: "Use $gms-pixel-perfect-css-from-figma to implement CSS from a Figma design in this WordPress project."

@@ -1,0 +1,240 @@
+{
+    "version": "0.4",
+    "title": "Industries",
+    "type": "page",
+    "page_settings": [],
+    "content": [
+        {
+            "id": "21d691fc",
+            "elType": "section",
+            "settings": {
+                "content_width": "boxed",
+                "gap": "extended",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "32",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "f3602d1a",
+                    "elType": "column",
+                    "settings": {
+                        "_column_size": 100
+                    },
+                    "elements": [
+                        {
+                            "id": "00c770dd",
+                            "elType": "widget",
+                            "widgetType": "gms-hero",
+                            "settings": {
+                                "slides": [
+                                    {
+                                        "layout": "split",
+                                        "label": "Industry",
+                                        "title": "Security Industry Verticals Supported",
+                                        "copy": "If your buyers are technical and your product is complex, you are in the right place.",
+                                        "image": {
+                                            "url": ""
+                                        },
+                                        "art_image": {
+                                            "url": "{{theme_url}}/assets/images/industry-hero-lock.png"
+                                        },
+                                        "primary_text": "",
+                                        "primary_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        },
+                                        "secondary_text": "",
+                                        "secondary_url": {
+                                            "url": "{{site_url}}/about-us/"
+                                        }
+                                    }
+                                ]
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "dae523c9",
+            "elType": "section",
+            "settings": {
+                "content_width": "boxed",
+                "gap": "extended",
+                "padding": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "0",
+                    "bottom": "48",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "8b12aa74",
+                    "elType": "column",
+                    "settings": {
+                        "_column_size": 100
+                    },
+                    "elements": [
+                        {
+                            "id": "d35d6c33",
+                            "elType": "widget",
+                            "widgetType": "gms-card-grid",
+                            "settings": {
+                                "eyebrow": "Industry",
+                                "title": "Security Industry Verticals Supported",
+                                "description": "Built for technical buyers in complex, trust-sensitive markets.",
+                                "cards": [
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Contract Security Guards",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Electronic Security Companies & Integrators",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Alarm & Monitoring Companies",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Executive Protection & Personal Security",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Event Security & Crowd Management",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Loss Prevention & Retail Security",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Private Investigation & Security",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Government & Municipal Security Contractors",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    },
+                                    {
+                                        "meta": "Industry",
+                                        "title": "Camera Monitoring & Access Control",
+                                        "text": "We help technical teams earn credibility and measurable trust that drives real opportunity.",
+                                        "bullets": "Trust-led positioning\nAuthority-based content\nHigh-intent demand capture",
+                                        "button_text": "Contact Us",
+                                        "button_url": {
+                                            "url": "{{site_url}}/contact-us/"
+                                        }
+                                    }
+                                ]
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "f64cd5c9",
+            "elType": "section",
+            "settings": {
+                "content_width": "boxed",
+                "gap": "extended",
+                "padding": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "0",
+                    "bottom": "48",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "ad3684fd",
+                    "elType": "column",
+                    "settings": {
+                        "_column_size": 100
+                    },
+                    "elements": [
+                        {
+                            "id": "32a81ac5",
+                            "elType": "widget",
+                            "widgetType": "gms-cta-banner",
+                            "settings": {
+                                "eyebrow": "Contact Us",
+                                "title": "Not sure where to start?",
+                                "description": "We bring the expertise, visibility, and measurable trust your audience needs.",
+                                "button_text": "Get a free audit",
+                                "button_url": {
+                                    "url": "{{site_url}}/contact-us/"
+                                },
+                                "image": {
+                                    "url": "{{theme_url}}/assets/images/image-3.png"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

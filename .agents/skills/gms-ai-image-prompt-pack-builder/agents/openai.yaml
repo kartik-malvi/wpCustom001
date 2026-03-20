@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Image Prompt Pack Builder"
+  short_description: "Create branded image prompts for site sections."
+  default_prompt: "Use $gms-ai-image-prompt-pack-builder to write section-specific image prompts for this project."

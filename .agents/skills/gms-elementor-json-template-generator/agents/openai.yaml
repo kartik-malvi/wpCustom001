@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elementor JSON Template Generator"
+  short_description: "Generate importable Elementor JSON templates."
+  default_prompt: "Use $gms-elementor-json-template-generator to create an importable Elementor JSON template for this project."

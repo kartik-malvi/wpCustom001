@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Section Image Mapper"
+  short_description: "Wire generated images into Elementor and theme assets."
+  default_prompt: "Use $gms-wordpress-section-image-mapper to map section images into this WordPress project."

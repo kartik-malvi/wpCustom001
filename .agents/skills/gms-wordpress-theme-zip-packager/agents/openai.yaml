@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Theme ZIP Packager"
+  short_description: "Build clean installable theme ZIP files."
+  default_prompt: "Use $gms-wordpress-theme-zip-packager to package a custom theme from this project into a ZIP."

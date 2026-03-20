@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma-to-Elementor Layout Mapper"
+  short_description: "Map Figma frames into Elementor structure."
+  default_prompt: "Use $gms-figma-to-elementor-layout-mapper to translate a Figma layout into Elementor sections and widgets for this project."

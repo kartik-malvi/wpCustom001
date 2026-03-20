@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Customizer Settings Exporter"
+  short_description: "Export portable theme customizer settings."
+  default_prompt: "Use $gms-wordpress-customizer-settings-exporter to export reusable Customizer settings for this project."

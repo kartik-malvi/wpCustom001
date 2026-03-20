@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elementor Global Styles Configurator"
+  short_description: "Map project tokens into Elementor globals."
+  default_prompt: "Use $gms-elementor-global-styles-configurator to set up Elementor global styles for this project."

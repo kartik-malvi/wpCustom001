@@ -1,0 +1,4 @@
+interface:
+  display_name: "Section Image Brief Generator"
+  short_description: "Define section-by-section image needs for the site."
+  default_prompt: "Use $gms-section-image-brief-generator to create image briefs for the relevant sections in this project."
