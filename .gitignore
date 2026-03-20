@@ -6,6 +6,9 @@ Thumbs.db
 /wp-content/cache/
 /wp-content/database/
 /wp-content/debug.log
+/wp-content/db.php
+/wp-content/index.php
+/wp-content/mu-plugins/
 /wp-content/upgrade/
 /wp-content/uploads/
 
